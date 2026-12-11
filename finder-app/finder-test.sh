@@ -8,7 +8,7 @@ set -u
 NUMFILES=10
 WRITESTR=AELD_IS_FUN
 WRITEDIR=/tmp/aesd-data
-username=$(cat conf/username.txt)
+username=$(cat username.txt)
 
 if [ $# -lt 3 ]
 then
