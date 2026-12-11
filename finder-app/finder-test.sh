@@ -7,7 +7,7 @@ set -u
 
 NUMFILES=10
 WRITESTR=AELD_IS_FUN
-WRITEDIR=/tmp/aeld-data
+WRITEDIR=/tmp/aesd-data
 username=$(cat conf/username.txt)
 
 if [ $# -lt 3 ]
@@ -33,10 +33,9 @@ rm -rf "${WRITEDIR}"
 
 # create $WRITEDIR if not assignment1
 #assignment=`cat conf/assignment.txt`
-assignment=`cat conf/assignment4-result.txt`
 
-if [ $assignment != 'assignment1' ]
-then
+#if [ $assignment != 'assignment1' ]
+#then
 	mkdir -p "$WRITEDIR"
 
 	#The WRITEDIR is in quotes because if the directory path consists of spaces, then variable substitution will consider it as multiple argument.
@@ -48,7 +47,7 @@ then
 	else
 		exit 1
 	fi
-fi
+#fi
 #echo "Removing the old writer utility and compiling as a native application"
 #make clean
 #make
