@@ -7,8 +7,8 @@ set -u
 
 NUMFILES=10
 WRITESTR=AELD_IS_FUN
-WRITEDIR=/tmp/aesd-data
-username=$(cat username.txt)
+WRITEDIR=/tmp/aeld-data
+username=$(cat conf/username.txt)
 
 if [ $# -lt 3 ]
 then
@@ -32,10 +32,11 @@ echo "Writing ${NUMFILES} files containing string ${WRITESTR} to ${WRITEDIR}"
 rm -rf "${WRITEDIR}"
 
 # create $WRITEDIR if not assignment1
-#assignment=`cat conf/assignment.txt`
+#assignment=`cat ../conf/assignment.txt`
+assignment=assignment4
 
-#if [ $assignment != 'assignment1' ]
-#then
+if [ $assignment != 'assignment1' ]
+then
 	mkdir -p "$WRITEDIR"
 
 	#The WRITEDIR is in quotes because if the directory path consists of spaces, then variable substitution will consider it as multiple argument.
@@ -47,13 +48,14 @@ rm -rf "${WRITEDIR}"
 	else
 		exit 1
 	fi
-#fi
+fi
 #echo "Removing the old writer utility and compiling as a native application"
 #make clean
 #make
 
 for i in $( seq 1 $NUMFILES)
 do
+#	./writer.sh "$WRITEDIR/${username}$i.txt" "$WRITESTR"
 	./writer "$WRITEDIR/${username}$i.txt" "$WRITESTR"
 done
 
