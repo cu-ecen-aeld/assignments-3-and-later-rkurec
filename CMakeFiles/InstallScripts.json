@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/garth/proj/assignment-5-1-rkurec/cmake_install.cmake",
+		"/home/garth/proj/assignment-5-1-rkurec/assignment-autotest/cmake_install.cmake",
+		"/home/garth/proj/assignment-5-1-rkurec/assignment-autotest/Unity/cmake_install.cmake",
+		"/home/garth/proj/assignment-5-1-rkurec/assignment-autotest/Unity/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
