@@ -168,7 +168,7 @@ static int serve_client(int connfd)
 
 int main(void)
 {
-    openlog("aesdsocket", LOG_PID, LOG_USER);
+    openlog("aesdsocketdata", LOG_PID, LOG_USER);
 
     /* Install signal handlers without SA_RESTART so blocking calls return EINTR */
     struct sigaction sa;
@@ -243,7 +243,7 @@ int main(void)
             status = -1;
             break;
         }
-        syslog(LOG_INFO, "accepted connection from %s", client_ip);
+        syslog(LOG_INFO, "Accepted connection from %s", client_ip);
 
         /* 6. Serve this client; a failure here ends only this connection */
         serve_client(connfd);

@@ -87,7 +87,7 @@ rebuild_cache/fast: rebuild_cache
 
 # Special rule for the target list_install_components
 list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"Unspecified\" \"library\""
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"Unspecified\""
 .PHONY : list_install_components
 
 # Special rule for the target list_install_components
@@ -184,7 +184,7 @@ unity: cmake_check_build_system
 
 # fast build rule for target.
 unity/fast:
-	$(MAKE) $(MAKESILENT) -f assignment-autotest/Unity/CMakeFiles/unity.dir/build.make assignment-autotest/Unity/CMakeFiles/unity.dir/build
+	$(MAKE) $(MAKESILENT) -f assignment-autotest/Unity/src/CMakeFiles/unity.dir/build.make assignment-autotest/Unity/src/CMakeFiles/unity.dir/build
 .PHONY : unity/fast
 
 # Help Target
